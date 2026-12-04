@@ -11,6 +11,6 @@ variable "zone_id" {
 }
 
 variable "domain_name" {
-    default = "daws92s.store"
+    default = "gcart.store"
 }
 
