@@ -8,7 +8,7 @@ terraform {
 
   backend "s3" {
     bucket       = "remote-tf-state-gcart-dev"
-    key          = "vpc.tfstate"
+    key          = "databases.tfstate"
     region       = "us-east-1"
     encrypt      = true
     use_lockfile = true
